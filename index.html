@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Michelle Martus | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        /* 🌑 Dark background */
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at top, #111, #000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+        }
+
+        .container {
+            width: 95%;
+            max-width: 900px;
+            padding: 30px;
+        }
+
+        /* 🧊 Glassy card */
+        .card {
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 22px;
+            padding: 40px 30px;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        header h1 {
+            font-size: 2.6rem;
+            color: #a5b4fc;
+        }
+
+        header p {
+            margin-top: 8px;
+            font-size: 1.1rem;
+            color: #e5e7eb;
+        }
+
+        .sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 18px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.35s ease;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        section:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(165, 180, 252, 0.4);
+        }
+
+        section h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #c7d2fe;
+        }
+
+        section p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #f1f5f9;
+        }
+
+        ul {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        ul li {
+            padding: 8px 0;
+            color: #f8fafc;
+        }
+
+        .project-status {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #fca5a5;
+        }
+
+        .contact {
+            margin-top: 40px;
+            padding: 25px;
+            border-radius: 18px;
+            background: linear-gradient(
+                135deg,
+                rgba(165, 180, 252, 0.35),
+                rgba(129, 140, 248, 0.35)
+            );
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .contact h2 {
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .contact a {
+            color: #ffffff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #e5e7eb;
+            opacity: 0.8;
+        }
+
+        /* 📱 Mobile */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <!-- Header -->
+        <header>
+            <h1>Michelle Martus</h1>
+            <p>BSIT Student | 3-NE</p>
+        </header>
+
+        <!-- Content -->
+        <div class="sections">
+
+            <!-- Career Objective -->
+            <section>
+                <h2>🎯 Career Objective</h2>
+                <p>
+                    A motivated Information Technology student aiming to enhance technical
+                    knowledge, gain hands-on experience, and continuously grow in a dynamic
+                    and supportive environment.
+                </p>
+            </section>
+
+            <!-- Skills -->
+            <section>
+                <h2>🛠 Skills</h2>
+                <ul>
+                    <li>Basic Computer Skills</li>
+                    <li>HTML & CSS Fundamentals</li>
+                    <li>Problem Solving</li>
+                    <li>Time Management</li>
+                    <li>Willingness to Learn</li>
+                </ul>
+            </section>
+
+            <!-- Projects -->
+            <section>
+                <h2>📂 Projects</h2>
+                <p class="project-status">None</p>
+                <p>Currently focusing on learning and skill development.</p>
+            </section>
+
+        </div>
+
+        <!-- Contact -->
+        <div class="contact">
+            <h2>📞 Contact</h2>
+            <p>
+                Facebook:
+                <a href="https://www.facebook.com/" target="_blank">
+                    Michelle Martus
+                </a>
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            © 2026 Michelle Martus | Portfolio
+        </footer>
+
+    </div>
+</div>
+
+</body>
+</html>
